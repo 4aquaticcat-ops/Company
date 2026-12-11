@@ -26,7 +26,7 @@ textarea {
     --h2-text: 1.5rem;
 
     /**Other Sizes**/
-    --margin-size: 150px;
+    --margin-size: 155px;
 
     /**If you want to use gradients directly on text 
     instead of the background, you can combine linear-gradient
@@ -67,9 +67,6 @@ h1, h2, h3, p {
     margin: 0;
     padding-top: 10px;
     max-width: 200px;
-
-     /* Adjust the top margin as needed */
- /* Adjust the size as needed */
 }
 
 nav ul{
@@ -164,13 +161,6 @@ main {
     gap: 20px; /* Adjust the gap between sections as needed */
     flex-wrap: wrap; /* Allow sections to wrap on smaller screens */
     justify-content: center; /* Center the sections horizontally */
-
-
-/*     display: flex;
-    flex-direction: row;
-    justify-content: center;
-    flex-wrap: wrap;
-    padding-top: 10px; */
 }
 
 .kontakt div{
@@ -213,7 +203,7 @@ input[type=submit]:hover{
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: top;
+    align-items: center;
     padding: 0 10px;
     margin: 0;
 }
